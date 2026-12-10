@@ -1,0 +1,37 @@
+{
+  "name": "inkline",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "prepare:ocr": "node scripts/copy-ocr-assets.mjs",
+    "predev": "npm run prepare:ocr",
+    "dev": "vite",
+    "prebuild": "npm run prepare:ocr",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "^5.2.6",
+    "@fontsource/dm-mono": "^5.2.6",
+    "@fontsource/dm-sans": "^5.2.6",
+    "@fontsource/kalam": "^5.2.6",
+    "@fontsource/patrick-hand": "^5.2.6",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/hin": "^1.0.0",
+    "@tesseract.js-data/mar": "^1.0.0",
+    "fflate": "^0.8.2",
+    "immer": "^10.1.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tesseract.js": "^7.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.7"
+  }
+}
