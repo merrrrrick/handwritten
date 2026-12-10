@@ -305,6 +305,64 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px s
   border-radius: 6px;
   box-shadow: 0 2px 7px #263b430d, inset 0 1px 0 #ffffffed;
 }
+
+.style-intro {
+  margin: -5px 0 18px;
+  color: #758387;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.font-size-row {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  align-items: center;
+  gap: 12px;
+}
+.font-size-row input[type="number"] {
+  width: 72px;
+  height: 38px;
+  border: 1px solid #dfe4e2;
+  border-radius: 7px;
+  padding: 0 9px;
+  color: #344b51;
+  background: #fff;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  box-shadow: inset 0 1px 2px #263b4308;
+}
+.font-size-row input[type="range"] { min-width: 0; }
+.color-control {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 12px;
+  color: #718084;
+  font: 10px 'DM Mono', monospace;
+}
+.color-control input[type="color"] {
+  width: 40px;
+  height: 34px;
+  padding: 3px;
+  border: 1px solid #dfe4e2;
+  border-radius: 7px;
+  background: white;
+  cursor: pointer;
+  box-shadow: 0 1px 2px #263b4310, 0 4px 10px #263b430d, inset 0 1px 0 #ffffffd9;
+}
+.alignment-group { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.alignment-group button {
+  min-height: 36px;
+  border: 1px solid #dfe4e2;
+  border-radius: 7px;
+  color: #68777b;
+  background: #fff;
+  font-size: 11px;
+  box-shadow: 0 1px 2px #263b4310, 0 4px 10px #263b430d, inset 0 1px 0 #ffffffd9;
+  transition: transform .16s ease-out, box-shadow .16s ease-out, background-color .16s ease-out;
+}
+.alignment-group button:hover { transform: translateY(-1px); box-shadow: 0 2px 4px #263b4314, 0 7px 14px #263b4312, inset 0 1px 0 #ffffffed; }
+.alignment-group button:active { transform: translateY(1px) scale(.985); box-shadow: inset 0 2px 5px #1e343b1c, 0 1px 2px #263b430a; }
+.alignment-group button.active { border-color: #b1c9cb; color: #315e68; background: #f0f6f6; box-shadow: 0 2px 7px #245f7010, inset 0 1px 0 #ffffffd9; }
 .compare-on .page-lines { visibility: hidden; }
 .print-document { display: none; }
 @media print {
