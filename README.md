@@ -14,6 +14,7 @@ Create an optimized static deployment with `npm run build`; Vite writes the site
 ## Current features
 
 - Editable text lines over ruled, notebook, grid, and plain pages or an uploaded scan.
+- Built-in PCCE bond paper (flattened scan) with 30 ruled rows: handwriting sits exactly on each printed line, wraps to the next row, and exports exactly as it appears in the editor.
 - Custom paper image uploads that stay with the project and can be reused on any page.
 - New pages inherit the active page's paper, margins, line spacing, size, font, and ink styling.
 - Built-in, self-hosted handwriting fonts and local TTF/OTF/WOFF2 font loading.
